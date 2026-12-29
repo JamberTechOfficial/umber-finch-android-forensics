@@ -1,0 +1,79 @@
+{
+  "audit_utc": "2026-12-29T15:10:42.097160+00:00",
+  "device_profile": {
+    "model": "Samsung Galaxy S20 (SM-G980F)",
+    "android_release": "13",
+    "security_patch": "2024-10-01",
+    "build_id": "TP1A.220624.014.G980FXXSMHXJ2",
+    "kernel": "4.19.87-27102101 aarch64",
+    "root_method": "Magisk (uid=0, context=u:r:magisk:s0)"
+  },
+  "package_metadata": {
+    "package_name": "com.anthropic.claude",
+    "version_name": "1.261214.19",
+    "version_code": 26121419,
+    "min_sdk": 32,
+    "target_sdk": 37,
+    "apk_signing_version": 3,
+    "installer_package": "com.android.vending",
+    "first_install_local_pkt": "2026-12-11 19:25:38+05:00",
+    "last_update_local_pkt": "2026-12-15 12:16:31+05:00",
+    "previous_version_before_update": "1.261209.19 (build 26120919)",
+    "android_gradle_plugin_version": "9.4.1",
+    "code_path_anonymized": "/data/app/~~<REDACTED>==/com.anthropic.claude-<REDACTED>=="
+  },
+  "apk_signing_certificates_v2_v3": [
+    {
+      "role": "Play App Signing / Lineage Cert A",
+      "der_size_bytes": 1420,
+      "sha256": "305a1e8a432e5ec0c612b2465359c3b88e3c95d6253599ac6088562b818b64a0",
+      "sha1": "a2fc9db5a6a9fe2e3694a33cf32aaa9941fd5a1d",
+      "validity_utc": "2024-05-31T18:30:20Z to 2054-05-31T18:30:20Z"
+    },
+    {
+      "role": "Play App Signing / Lineage Cert B",
+      "der_size_bytes": 884,
+      "sha256": "3ee0b84348c1acf450baab8e232c3c56b0377932e59c9c595c91a5c88995ae3f",
+      "sha1": "72a4abd3cba1c79e3f6060f20e1556822a39c3f2",
+      "validity_utc": "2024-05-31T18:30:20Z to 2054-05-31T18:30:20Z"
+    },
+    {
+      "role": "Original Signing Lineage Cert C",
+      "der_size_bytes": 1421,
+      "sha256": "3257d599a49d2c961a471ca9843f59d341a405884583fc087df4237b733bbd6d",
+      "sha1": "b1af3a0bf998aeede1a8716a539e5a59da1d86d6",
+      "validity_utc": "2020-05-19T10:35:21Z to 2050-05-19T10:35:21Z"
+    }
+  ],
+  "apk_file_hashes": {
+    "base.apk": {
+      "size_bytes": 70694896,
+      "mtime_utc": "2026-12-15T07:13:13.803457+00:00",
+      "sha256": "d6a34c8b136a8eb372024f5dde3a9b2a1e54c319446e2b3a3ba3759ec2c726c6"
+    },
+    "split_config.arm64_v8a.apk": {
+      "size_bytes": 7623677,
+      "mtime_utc": "2026-12-15T07:12:37.523457+00:00",
+      "sha256": "3957334e77c2430530d20cc72f1c31d803eb5697cf9830742c7c8dc1ac088749"
+    }
+  },
+  "encrypted_payload_asset": {
+    "apk_entry": "assets/tables.bin",
+    "size_bytes": 59190,
+    "zip_compress_type": "STORED",
+    "crc32": "0x82574494",
+    "sha256": "002125268202d3d78b7336ad40b2a99dcca2b5818bdbe6eb54cb157f2203407f",
+    "md5": "7f17960fcd0f6fb0d19fc019c796e6f3",
+    "shannon_entropy_bits_per_byte": 7.996802,
+    "first_32_bytes_hex": "d190a8b1e507b9a8a7931fd01957aad9cab9df88aeeb24f39d059b127d0bacfe",
+    "last_32_bytes_hex": "8cd5e213e11d0234966d62beef77b5fcd27b6b439d32f774c0fbf2dba25e3c21"
+  },
+  "runtime_permissions_user_0": {
+    "android.permission.READ_CALENDAR": false,
+    "android.permission.WRITE_CALENDAR": false,
+    "android.permission.POST_NOTIFICATIONS": false,
+    "android.permission.ACCESS_FINE_LOCATION": false,
+    "android.permission.ACCESS_COARSE_LOCATION": false,
+    "android.permission.RECORD_AUDIO": false
+  }
+}

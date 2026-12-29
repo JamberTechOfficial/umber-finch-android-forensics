@@ -1,0 +1,459 @@
+{
+  "package": "com.anthropic.claude",
+  "version_name": "1.261214.19",
+  "version_code": 26121419,
+  "base_apk_sha256": "d6a34c8b136a8eb372024f5dde3a9b2a1e54c319446e2b3a3ba3759ec2c726c6",
+  "decoder_note": "Extracted using an instruction-aligned Android Dalvik bytecode decoder honoring exact opcode widths and switch/fill-array payloads (zero false positives).",
+  "total_classes_audited": 72,
+  "verified_lh32_api_count": 139,
+  "verified_lh32_apis": [
+    "Landroid/app/admin/DevicePolicyManager;->getActiveAdmins",
+    "Landroid/bluetooth/BluetoothAdapter;->isOffloadedScanBatchingSupported",
+    "Landroid/content/ClipboardManager;->getPrimaryClipDescription",
+    "Landroid/content/Context;->getApplicationContext",
+    "Landroid/content/Context;->getApplicationInfo",
+    "Landroid/content/Context;->getAssets",
+    "Landroid/content/Context;->getSystemService",
+    "Landroid/content/Context;->registerReceiver",
+    "Landroid/content/pm/PackageManager;->getChangedPackages",
+    "Landroid/content/pm/PackageManager;->getInstallerPackageName",
+    "Landroid/content/pm/PackageManager;->getPackageInfo",
+    "Landroid/content/pm/PackageManager;->resolveActivity",
+    "Landroid/content/res/AssetManager;->open",
+    "Landroid/graphics/Canvas;->drawPicture",
+    "Landroid/graphics/Picture;->getHeight",
+    "Landroid/graphics/Picture;->getWidth",
+    "Landroid/hardware/camera2/CameraManager$AvailabilityCallback;-><init>",
+    "Landroid/hardware/camera2/CameraManager$TorchCallback;-><init>",
+    "Landroid/hardware/camera2/CameraManager;->unregisterAvailabilityCallback",
+    "Landroid/hardware/camera2/CameraManager;->unregisterTorchCallback",
+    "Landroid/media/ImageReader;->getSurface",
+    "Landroid/media/MediaCodecInfo;->getName",
+    "Landroid/media/MediaCodecList;-><init>",
+    "Landroid/media/MediaCodecList;->getCodecInfos",
+    "Landroid/media/MediaDrm;-><init>",
+    "Landroid/media/MediaDrm;->getPropertyByteArray",
+    "Landroid/media/MediaDrm;->isCryptoSchemeSupported",
+    "Landroid/opengl/EGL14;->eglChooseConfig",
+    "Landroid/opengl/EGL14;->eglCreateContext",
+    "Landroid/opengl/EGL14;->eglCreatePbufferSurface",
+    "Landroid/opengl/EGL14;->eglDestroyContext",
+    "Landroid/opengl/EGL14;->eglDestroySurface",
+    "Landroid/opengl/EGL14;->eglGetDisplay",
+    "Landroid/opengl/EGL14;->eglInitialize",
+    "Landroid/opengl/EGL14;->eglMakeCurrent",
+    "Landroid/opengl/EGL14;->eglReleaseThread",
+    "Landroid/opengl/GLES20;->glBindBuffer",
+    "Landroid/opengl/GLES20;->glBufferData",
+    "Landroid/opengl/GLES20;->glDeleteBuffers",
+    "Landroid/opengl/GLES20;->glDisableVertexAttribArray",
+    "Landroid/opengl/GLES20;->glEnableVertexAttribArray",
+    "Landroid/opengl/GLES20;->glGenBuffers",
+    "Landroid/opengl/GLES20;->glGetError",
+    "Landroid/opengl/GLES20;->glGetString",
+    "Landroid/opengl/GLES20;->glReadPixels",
+    "Landroid/opengl/GLES20;->glVertexAttribPointer",
+    "Landroid/os/Process;->setThreadPriority",
+    "Landroid/os/SystemClock;->elapsedRealtime",
+    "Landroid/os/Trace;->endSection",
+    "Landroid/os/UserManager;->getSerialNumberForUser",
+    "Landroid/os/UserManager;->getUserCreationTime",
+    "Landroid/os/storage/StorageManager;->getCacheQuotaBytes",
+    "Landroid/os/storage/StorageManager;->getUuidForPath",
+    "Landroid/provider/Settings$Global;->getString",
+    "Landroid/provider/Settings$Secure;->getString",
+    "Landroid/se/omapi/Reader;->getName",
+    "Landroid/se/omapi/SEService;-><init>",
+    "Landroid/se/omapi/SEService;->getReaders",
+    "Landroid/se/omapi/SEService;->shutdown",
+    "Landroid/security/keystore/KeyGenParameterSpec$Builder;-><init>",
+    "Landroid/security/keystore/KeyGenParameterSpec$Builder;->build",
+    "Landroid/security/keystore/KeyGenParameterSpec$Builder;->setAlgorithmParameterSpec",
+    "Landroid/security/keystore/KeyGenParameterSpec$Builder;->setAttestationChallenge",
+    "Landroid/security/keystore/KeyGenParameterSpec$Builder;->setDigests",
+    "Landroid/security/keystore/KeyInfo;->isInsideSecureHardware",
+    "Landroid/telephony/SubscriptionManager;->getDefaultSubscriptionId",
+    "Landroid/telephony/TelephonyCallback;-><init>",
+    "Landroid/telephony/TelephonyManager;->getNetworkCountryIso",
+    "Landroid/telephony/TelephonyManager;->getNetworkOperator",
+    "Landroid/telephony/TelephonyManager;->getSimCountryIso",
+    "Landroid/telephony/TelephonyManager;->getSimOperator",
+    "Landroid/view/Display$HdrCapabilities;->getDesiredMaxLuminance",
+    "Landroid/view/Display$Mode;->getPhysicalHeight",
+    "Landroid/view/Display$Mode;->getPhysicalWidth",
+    "Landroid/view/Display$Mode;->getRefreshRate",
+    "Landroid/view/Display;->getSupportedModes",
+    "Landroid/view/Surface;->lockCanvas",
+    "Landroid/view/Surface;->unlockCanvasAndPost",
+    "Landroid/view/accessibility/AccessibilityManager;->isTouchExplorationEnabled",
+    "Landroid/view/inputmethod/InputMethodManager;->getEnabledInputMethodList",
+    "Landroid/webkit/WebView;->getCurrentWebViewPackage",
+    "Ljava/io/Closeable;->close",
+    "Ljava/io/File;-><init>",
+    "Ljava/io/File;->getCanonicalPath",
+    "Ljava/io/File;->list",
+    "Ljava/io/FileInputStream;-><init>",
+    "Ljava/io/InputStreamReader;-><init>",
+    "Ljava/io/InputStreamReader;->close",
+    "Ljava/io/Reader;->read",
+    "Ljava/lang/Process;->destroy",
+    "Ljava/lang/Process;->getInputStream",
+    "Ljava/lang/Process;->waitFor",
+    "Ljava/lang/ProcessBuilder;-><init>",
+    "Ljava/lang/ProcessBuilder;->redirectErrorStream",
+    "Ljava/lang/ProcessBuilder;->start",
+    "Ljava/lang/RuntimeException;-><init>",
+    "Ljava/lang/System;->nanoTime",
+    "Ljava/net/DatagramPacket;-><init>",
+    "Ljava/net/DatagramPacket;->getAddress",
+    "Ljava/net/DatagramSocket;-><init>",
+    "Ljava/net/DatagramSocket;->close",
+    "Ljava/net/DatagramSocket;->receive",
+    "Ljava/net/DatagramSocket;->send",
+    "Ljava/net/DatagramSocket;->setSoTimeout",
+    "Ljava/net/InetSocketAddress;-><init>",
+    "Ljava/net/Socket;-><init>",
+    "Ljava/net/Socket;->close",
+    "Ljava/net/Socket;->connect",
+    "Ljava/net/URL;-><init>",
+    "Ljava/net/URL;->getDefaultPort",
+    "Ljava/net/URL;->getHost",
+    "Ljava/net/URL;->getPort",
+    "Ljava/security/Key;->getAlgorithm",
+    "Ljava/security/Key;->getEncoded",
+    "Ljava/security/KeyFactory;->getInstance",
+    "Ljava/security/KeyFactory;->getKeySpec",
+    "Ljava/security/KeyPairGenerator;->generateKeyPair",
+    "Ljava/security/KeyPairGenerator;->getInstance",
+    "Ljava/security/KeyPairGenerator;->initialize",
+    "Ljava/security/KeyStore;->deleteEntry",
+    "Ljava/security/KeyStore;->getCertificateChain",
+    "Ljava/security/KeyStore;->getInstance",
+    "Ljava/security/KeyStore;->getKey",
+    "Ljava/security/KeyStore;->load",
+    "Ljava/security/MessageDigest;->digest",
+    "Ljava/security/Signature;->getInstance",
+    "Ljava/security/Signature;->initSign",
+    "Ljava/security/Signature;->sign",
+    "Ljava/security/Signature;->update",
+    "Ljava/security/cert/Certificate;->getEncoded",
+    "Ljava/security/cert/Certificate;->getPublicKey",
+    "Ljava/security/spec/ECGenParameterSpec;-><init>",
+    "Ljava/util/zip/Adler32;-><init>",
+    "Ljava/util/zip/Adler32;->update",
+    "Ljavax/crypto/Cipher;->doFinal",
+    "Ljavax/crypto/Cipher;->getInstance",
+    "Ljavax/crypto/Cipher;->init",
+    "Ljavax/crypto/spec/GCMParameterSpec;-><init>",
+    "Ljavax/crypto/spec/SecretKeySpec;-><init>"
+  ],
+  "verified_lh32_fields": [
+    "Landroid/hardware/SensorEvent;.values:[F",
+    "Landroid/opengl/EGL14;.EGL_NO_CONTEXT:Landroid/opengl/EGLContext;",
+    "Landroid/opengl/EGL14;.EGL_NO_SURFACE:Landroid/opengl/EGLSurface;",
+    "Landroid/os/Build$VERSION;.SDK_INT:I",
+    "Landroid/os/Build;.BRAND:Ljava/lang/String;",
+    "Landroid/os/Build;.DEVICE:Ljava/lang/String;",
+    "Landroid/os/Build;.HARDWARE:Ljava/lang/String;",
+    "Landroid/os/Build;.MANUFACTURER:Ljava/lang/String;",
+    "Landroid/os/Build;.MODEL:Ljava/lang/String;",
+    "Landroid/os/Build;.TAGS:Ljava/lang/String;",
+    "Landroid/os/Build;.TYPE:Ljava/lang/String;",
+    "Ljava/lang/Boolean;.FALSE:Ljava/lang/Boolean;",
+    "Ljava/lang/Boolean;.TRUE:Ljava/lang/Boolean;",
+    "Ljava/lang/Boolean;.TYPE:Ljava/lang/Class;",
+    "Ljava/lang/Integer;.TYPE:Ljava/lang/Class;",
+    "Ljava/lang/Void;.TYPE:Ljava/lang/Class;",
+    "Ljava/math/BigInteger;.ZERO:Ljava/math/BigInteger;",
+    "Ljava/net/Proxy;.NO_PROXY:Ljava/net/Proxy;",
+    "Ljava/nio/ByteOrder;.LITTLE_ENDIAN:Ljava/nio/ByteOrder;",
+    "Ljava/util/Locale;.ROOT:Ljava/util/Locale;",
+    "Ljava/util/concurrent/TimeUnit;.MILLISECONDS:Ljava/util/concurrent/TimeUnit;"
+  ],
+  "verified_lh32_strings_by_class": {
+    "classes2.dex:Lh32/b1;": [
+      "worker"
+    ],
+    "classes2.dex:Lh32/b6;": [
+      "7351c9",
+      "dff438",
+      "h",
+      "organization",
+      "organizations/{organization}/device_check_token"
+    ],
+    "classes2.dex:Lh32/b;": [
+      "AndroidKeyStore",
+      "EC",
+      "SHA-256",
+      "SHA256withECDSA",
+      "secp256r1",
+      "sync_2"
+    ],
+    "classes2.dex:Lh32/bk;": [
+      "AndroidKeyStore",
+      "sync_2",
+      "timeout"
+    ],
+    "classes2.dex:Lh32/c3;": [
+      "no_chain",
+      "timeout"
+    ],
+    "classes2.dex:Lh32/c5;": [
+      "anthropic-sync",
+      "x-mcp-upstream-content-type"
+    ],
+    "classes2.dex:Lh32/s;": [
+      "everyone",
+      "no_token",
+      "off"
+    ],
+    "classes2.dex:Lh32/t;": [
+      "android_mossy_pebble",
+      "android_tawny_lichen"
+    ],
+    "classes2.dex:Lh32/x;": [
+      "",
+      "google_sign_in_web_client_id"
+    ],
+    "classes3.dex:Lh32/q;": [
+      "",
+      "15302f61cb2c"
+    ],
+    "classes4.dex:Lh32/b7;": [
+      "3f76ec",
+      "48c782",
+      "a0ac3e",
+      "c70412"
+    ],
+    "classes5.dex:Lh32/bc_;": [
+      "app.launchWindow/paint"
+    ],
+    "classes5.dex:Lh32/bd;": [
+      "(?!)",
+      "Check failed."
+    ],
+    "classes5.dex:Lh32/bj;": [
+      "AndroidKeyStore",
+      "sync_2"
+    ],
+    "classes5.dex:Lh32/bv;": [
+      "Check failed."
+    ],
+    "classes5.dex:Lh32/bw;": [
+      "",
+      "127.0.0.1",
+      "224.0.0.251",
+      "Check failed.",
+      "Failed requirement.",
+      "Required value was null.",
+      "_tcp",
+      "local"
+    ],
+    "classes5.dex:Lh32/c2;": [
+      "Required value was null."
+    ],
+    "classes5.dex:Lh32/c8;": [
+      "\n",
+      "#apart",
+      "#r",
+      "Check failed.",
+      "Required value was null.",
+      "a423062dbe0007bc0252e61f93750e09e95fbaf874ca3b3bc0a88039f36c05b6",
+      "|"
+    ],
+    "classes5.dex:Lh32/c9;": [
+      "",
+      "13df72b775e2",
+      "6791bfe3383a",
+      "9785e5130f55",
+      "e4de6a292c7f"
+    ],
+    "classes5.dex:Lh32/cd;": [
+      "Required value was null."
+    ],
+    "classes5.dex:Lh32/ch;": [
+      "/proc/self",
+      "AES",
+      "AES/GCM/NoPadding",
+      "C",
+      "Check failed.",
+      "H",
+      "P",
+      "T",
+      "U",
+      "^/(proc|sdcard|storage|mnt|data_mirror|data/(data|user|user_de|media|app|misc|system))",
+      "a",
+      "agree",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j",
+      "k",
+      "l",
+      "n",
+      "o",
+      "p",
+      "pad",
+      "q",
+      "r",
+      "random",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "wrap",
+      "x",
+      "y",
+      "z"
+    ],
+    "classes5.dex:Lh32/h;": [
+      "toLowerCase"
+    ],
+    "classes5.dex:Lh32/j;": [
+      "Check failed.",
+      "Collection contains no element matching the predicate.",
+      "Infinity",
+      "Math",
+      "NaN",
+      "Required value was null.",
+      "String",
+      "X_",
+      "acos",
+      "c",
+      "length",
+      "n",
+      "new",
+      "prototype",
+      "sqrt",
+      "toLowerCase",
+      "trim",
+      "undefined"
+    ],
+    "classes5.dex:Lh32/l;": [
+      "",
+      ":",
+      "CPU implementer",
+      "CPU part",
+      "Features",
+      "flags"
+    ],
+    "classes5.dex:Lh32/p;": [
+      "",
+      "@",
+      "x",
+      "|"
+    ],
+    "classes5.dex:Lh32/z;": [
+      "Required value was null.",
+      "tables.bin"
+    ],
+    "classes7.dex:Lh32/m;": [
+      "0x[0-9a-f]{1,8}:0x[0-9a-f]{1,8}",
+      "[a-z0-9_]{1,24}",
+      "^\\d+\\.\\d+(\\.\\d+)?(-android\\d+)?",
+      "bootimage",
+      "dev-keys",
+      "eng",
+      "odm",
+      "odm_dlkm",
+      "other",
+      "product",
+      "release-keys",
+      "system",
+      "system_dlkm",
+      "system_ext",
+      "test-keys",
+      "user",
+      "userdebug",
+      "vendor",
+      "vendor_dlkm"
+    ],
+    "classes7.dex:Lh32/n;": [
+      "/proc/cpuinfo",
+      "Null is not a valid value of FirebaseApp.",
+      "getprop",
+      "list",
+      "service"
+    ]
+  },
+  "key_architecture_classes": {
+    "Lh32/t;": {
+      "dex": "classes2.dex",
+      "role": "GrowthBook feature-flag definitions: android_mossy_pebble, android_tawny_lichen"
+    },
+    "Lh32/s;": {
+      "dex": "classes2.dex",
+      "role": "Mode gate evaluator; default mode 'off', supports 'no_token' and 'everyone'"
+    },
+    "Lh32/b6;": {
+      "dex": "classes2.dex",
+      "role": "Device-check orchestrator calling organizations/{organization}/device_check_token"
+    },
+    "Lh90/d;": {
+      "dex": "classes2.dex",
+      "role": "Secondary device_check_token requester gated by 'everyone' / 'no_token'"
+    },
+    "Lh32/c5;": {
+      "dex": "classes2.dex",
+      "role": "HTTP response header interceptor triggering async run when header 'anthropic-sync' is present (and 'x-mcp-upstream-content-type' absent)"
+    },
+    "Lh32/z;": {
+      "dex": "classes5.dex",
+      "role": "Loads assets/tables.bin via AssetManager.open and hands bytes to AES-GCM decryptor Lh32/ch;->G"
+    },
+    "Lh32/ch;": {
+      "dex": "classes5.dex",
+      "role": "AES/GCM/NoPadding decryptor, 30-entry host bridge (g,k,u,d,t,r,e,l,p,q,h,a,w,i,j,z,f,b,n,H,C,U,P,v,o,x,y,T,s,c), crypto primitives (agree,wrap,pad,random), ProcessBuilder runner with TimerTask watchdog, and privacy path-denylist regex"
+    },
+    "Lh32/j;": {
+      "dex": "classes5.dex",
+      "role": "Embedded JavaScript-like bytecode interpreter VM executing decrypted tables.bin logic"
+    },
+    "Lh32/c8;": {
+      "dex": "classes5.dex",
+      "role": "Verifies newline-joined policy/allowlist table against hardcoded SHA-256 a423062dbe0007bc0252e61f93750e09e95fbaf874ca3b3bc0a88039f36c05b6"
+    },
+    "Lh32/cd;": {
+      "dex": "classes5.dex",
+      "role": "File read (FileInputStream) and directory list (File.list) host functions gated by SHA-256-verified allowlist regex Lh32/bd;.K"
+    },
+    "Ld73/b3;": {
+      "dex": "classes5.dex",
+      "role": "File.exists() host probe enforcing denylist regex Lh32/ch;.C (^/(proc|sdcard|storage|mnt|data_mirror|data/(data|user|user_de|media|app|misc|system))) so private/user paths return false without touching File.exists()"
+    },
+    "Lh32/b;": {
+      "dex": "classes2.dex",
+      "role": "AndroidKeyStore EC secp256r1 hardware attestation key generator/signer under alias 'sync_2'"
+    },
+    "Lh32/bw;": {
+      "dex": "classes5.dex",
+      "role": "Native probe hub: MediaDrm, PackageManager, DevicePolicyManager, TelephonyManager, ClipboardManager (ClipDescription), OpenGL ES 2.0 glReadPixels, Settings$Global/Secure, UserManager, StorageManager, TCP 127.0.0.1 & UDP mDNS 224.0.0.251"
+    },
+    "Lh32/bv;": {
+      "dex": "classes5.dex",
+      "role": "ActivityManager.getMemoryInfo and OMAPI Secure Element (SEService.getReaders) probe"
+    },
+    "Lh32/q;": {
+      "dex": "classes3.dex",
+      "role": "Headless EGL14 pbuffer + GLES20.glGetString GPU fingerprinter"
+    },
+    "Lh32/n;": {
+      "dex": "classes7.dex",
+      "role": "ProcessBuilder calls to 'getprop' and 'service list', reads /proc/cpuinfo, MediaCodecList, and android.os.Build.* fields"
+    },
+    "Lj86/l;": {
+      "dex": "classes2.dex",
+      "role": "Separate pre-existing anti-fraud SDK (Sift-style device_fingerprint & process telemetry)"
+    },
+    "Lj86/m;": {
+      "dex": "classes2.dex",
+      "role": "Separate pre-existing root/Xposed/LuckyPatcher/ro.debuggable detector"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "verdict": "DORMANT_NEVER_EXECUTED_AND_CONTAINED",
+  "non_execution_proofs": [
+    {
+      "id": "PROOF-1",
+      "source": "GrowthBook Bootstrap Cache (cache.json)",
+      "mtime_utc": "2026-12-12T17:48:19.679996+00:00",
+      "finding": "Neither android_mossy_pebble nor android_tawny_lichen was delivered in the 74-flag GrowthBook cache; cache predates the Dec 15, 2026 update."
+    },
+    {
+      "id": "PROOF-2",
+      "source": "Android Keystore SQLite (/data/misc/keystore/persistent.sqlite)",
+      "query": "SELECT * FROM keyentry WHERE namespace=10426 OR alias LIKE '%sync_2%'",
+      "finding": "0 rows returned. The hardware attestation keypair (EC secp256r1, alias sync_2) created by Lh32/b; on execution was never generated."
+    },
+    {
+      "id": "PROOF-3",
+      "source": "Foreground Resume & Telemetry Logs (app_stats.xml, events.jsonl, Sentry breadcrumbs.json, Datadog rum-pending-v2)",
+      "finding": "app_stats.last_resumed_at = 2026-08-29T10:45:46.685Z (never opened in foreground during Dec 15-27). After Play Store update on 2026-12-15T07:16:58.995Z, only a silent background_launch occurred ('Application Updated' + 'claudeai.app.process_started'), followed 5ms later by LOW_MEMORY warning and process termination."
+    },
+    {
+      "id": "PROOF-4",
+      "source": "WorkManager Database (androidx.work.workdb-wal) & App Data Tree",
+      "finding": "Zero decrypted payloads, zero device_check artifacts, and only com.anthropic.claude.observability.EventFlushWorker observed in WorkManager WAL."
+    },
+    {
+      "id": "PROOF-5",
+      "source": "Samsung Device Care Deep Sleep (dumpsys package com.anthropic.claude)",
+      "pre_containment_state": {
+        "enabled": 4,
+        "enabled_meaning": "COMPONENT_ENABLED_STATE_DISABLED_UNTIL_USED",
+        "lastDisabledCaller": "auto_disabler",
+        "running_processes": 0
+      }
+    }
+  ],
+  "containment_action_taken": {
+    "timestamp_utc": "2026-12-29T15:16:47.134733+00:00",
+    "commands_executed": [
+      "am force-stop com.anthropic.claude",
+      "pm disable-user --user 0 com.anthropic.claude"
+    ],
+    "post_containment_state": {
+      "installed": true,
+      "stopped": true,
+      "enabled": 3,
+      "enabled_meaning": "COMPONENT_ENABLED_STATE_DISABLED_USER",
+      "lastDisabledCaller": "shell:1000",
+      "rationale": "Hard-disabling prevents accidental launch via deep links, launcher taps, FCM, or WorkManager while non-destructively preserving the exact Play Store APK artifact on disk for independent hash verification."
+    }
+  },
+  "full_device_sweep_summary": {
+    "partitions_and_roots_scanned": [
+      "/",
+      "/system",
+      "/vendor",
+      "/product",
+      "/odm",
+      "/prism",
+      "/optics",
+      "/omr",
+      "/data/user/0",
+      "/data/user/95",
+      "/data/user_de/0",
+      "/data/user_de/95",
+      "/data/media/0",
+      "/data/media/95",
+      "/data/media/obb",
+      "/data/system",
+      "/data/misc",
+      "/data/adb",
+      "/data/local",
+      "/cache",
+      "/metadata",
+      "/efs"
+    ],
+    "installed_apks_scanned_in_data_app": 724,
+    "desktop_umber_finch_bin_found": false,
+    "browsers_audited": [
+      "com.android.chrome",
+      "com.chrome.canary",
+      "com.chrome.dev",
+      "com.vivaldi.browser",
+      "site.mises.browser_stable",
+      "com.markhor.browser"
+    ],
+    "cloud_remotes_scanned": "Mounted Google Drive remotes + Google Drive Trash (0 hits)",
+    "older_local_backup_checked": {
+      "filename": "claude_patched_full.apks",
+      "approx_date": "2026-08",
+      "umber_finch_or_tables_bin_present": false
+    },
+    "secondary_non_executable_traces": [
+      "Facebook newsfeed cache entry quoting a news post about Anthropic's Umber Finch controversy",
+      "Chrome history single visit to https://claude.ai/login (no cached scanner scripts)"
+    ],
+    "false_positives_ruled_out": [
+      "com.google.android.gms/app_module_webview/goldfinch (Google Play Services WebView module)",
+      "user_scanner/email_scan/fitness/finch.py (Termux OSINT Python package)",
+      "rclone binary string gopkg.in/natefinch/lumberjack.v2 (Go log-rotation dependency)",
+      "llmfit/data/hf_models.json minnesotanlp/Finch-8B (HuggingFace model catalog)",
+      "com.jazz.jazzworld mini_sdk_phone_nuumber_back_icon.png (typo 'nuumber' in unrelated app)"
+    ]
+  }
+}

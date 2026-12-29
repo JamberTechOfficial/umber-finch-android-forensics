@@ -1,0 +1,18 @@
+# Never commit proprietary binaries, APKs, databases, or local user dumps
+*.apk
+*.apks
+*.bin
+*.dex
+*.odex
+*.vdex
+*.art
+*.so
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.xml
+*.jsonl
+.DS_Store
+__pycache__/
+*.pyc

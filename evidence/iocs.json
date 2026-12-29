@@ -1,0 +1,49 @@
+{
+  "campaign_or_module": "Anthropic Claude Android Device-Check / Umber Finch Counterpart",
+  "affected_android_package": "com.anthropic.claude",
+  "confirmed_affected_build": {
+    "version_name": "1.261214.19",
+    "version_code": 26121419,
+    "base_apk_sha256": "d6a34c8b136a8eb372024f5dde3a9b2a1e54c319446e2b3a3ba3759ec2c726c6",
+    "split_arm64_sha256": "3957334e77c2430530d20cc72f1c31d803eb5697cf9830742c7c8dc1ac088749"
+  },
+  "encrypted_payload": {
+    "path_inside_apk": "assets/tables.bin",
+    "size_bytes": 59190,
+    "sha256": "002125268202d3d78b7336ad40b2a99dcca2b5818bdbe6eb54cb157f2203407f",
+    "md5": "7f17960fcd0f6fb0d19fc019c796e6f3",
+    "crc32": "0x82574494",
+    "shannon_entropy": 7.996802,
+    "cipher": "AES/GCM/NoPadding"
+  },
+  "network_indicators": {
+    "api_route": "organizations/{organization}/device_check_token",
+    "http_response_trigger_header": "anthropic-sync",
+    "http_header_exclusion": "x-mcp-upstream-content-type",
+    "local_probe_targets": [
+      "127.0.0.1",
+      "224.0.0.251 (_tcp / local mDNS)"
+    ]
+  },
+  "feature_flags": {
+    "android_config_gate": "android_mossy_pebble",
+    "android_bool_gate": "android_tawny_lichen",
+    "gate_modes": [
+      "off",
+      "no_token",
+      "everyone"
+    ],
+    "sha256_base64_hashes": {
+      "android_mossy_pebble": "XLp/STxe3dPhAhyGPfP2Uyyme/f1ZxSCUPeu5QQjnRU=",
+      "android_tawny_lichen": "6oEx3RekRV98or0tyHDZTgKX2+7h+8DOQQr+nkzbr+U="
+    }
+  },
+  "android_keystore_indicator": {
+    "provider": "AndroidKeyStore",
+    "alias": "sync_2",
+    "algorithm": "EC (secp256r1 / SHA256withECDSA)"
+  },
+  "hardcoded_policy_sha256_in_Lh32_c8": "a423062dbe0007bc0252e61f93750e09e95fbaf874ca3b3bc0a88039f36c05b6",
+  "dex_obfuscated_package": "Lh32/* (build 26121419; ProGuard/R8 names vary across builds)",
+  "privacy_denylist_regex_in_Lh32_ch": "^/(proc|sdcard|storage|mnt|data_mirror|data/(data|user|user_de|media|app|misc|system))"
+}

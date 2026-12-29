@@ -1,0 +1,248 @@
+{
+  "source_file_anonymized": "/data/user/0/com.anthropic.claude/files/global/global_bootstrap/cache.json",
+  "cache_mtime_utc": "2026-12-12T17:48:19.679996+00:00",
+  "total_hashed_flags_in_cache": 74,
+  "decoded_flag_count": 43,
+  "target_device_check_flags_verification": {
+    "android_mossy_pebble": {
+      "sha256_base64": "XLp/STxe3dPhAhyGPfP2Uyyme/f1ZxSCUPeu5QQjnRU=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "android_tawny_lichen": {
+      "sha256_base64": "6oEx3RekRV98or0tyHDZTgKX2+7h+8DOQQr+nkzbr+U=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "umber_finch": {
+      "sha256_base64": "8hMe9+FFvVLbat9lhhwCdVvL2bQpZE0ekn0jeAEAzb0=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "umber-finch": {
+      "sha256_base64": "L2poLRtoNh7lQ+NySWgx9uV7ovC5hA2Mf/cP7gCTZDc=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "cai_glistening_summit": {
+      "sha256_base64": "d0Ci65L1tktmwzr/nZpfXPtroZOap7O00FHyABRVHdk=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "russet_dunlin_v1": {
+      "sha256_base64": "zWvnQGma3lwYHE4PI98mrC1q7SpVkXuZBfmr73A7Zoo=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "claudeai_cedar_finch_config": {
+      "sha256_base64": "lXa2ItVur865pbOgTh86i1kEFeKHJ9d1mbndekV/OWw=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "claudeai_umber_tarn_beacon": {
+      "sha256_base64": "WMKkoW8my30eKb/222liC7nEuQqnj4yBkZp76yvsC5U=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "android_device_check_opens_sign_in_sheet": {
+      "sha256_base64": "R+d6PNguq3EuIuR3852IubjNnyfAnv7GG1S8kACr63s=",
+      "present_in_local_cache": false,
+      "value": null
+    },
+    "android_device_bound_sign_in": {
+      "sha256_base64": "P/l9pVT6BYg0UmEn0KouPjZSOKcQpm491SPeLJSXPt4=",
+      "present_in_local_cache": true,
+      "value": true
+    }
+  },
+  "decoded_flags_summary": {
+    "android_amber_turnstile": true,
+    "android_bootstrap_refresh_min_interval_sec": 900,
+    "android_copper_heron": true,
+    "android_cronet_carries_calls": true,
+    "android_datadog_skip_non_fatal_anrs_11_to_13": true,
+    "android_device_bound_sign_in": true,
+    "android_home_widget_draw_off_main": true,
+    "android_home_widget_saved_list": true,
+    "android_measures_slow_frames": false,
+    "android_share_waits_for_next_sign_in": false,
+    "android_sign_in_asks_play_age": true,
+    "android_sign_in_email_standard": true,
+    "android_sign_in_opens_connection": true,
+    "android_sign_in_outdates_old_refusals": false,
+    "android_sign_in_play_longer_wait": true,
+    "android_sign_in_play_retry_after_other": false,
+    "android_sign_in_send_standard": true,
+    "android_sign_in_standard_over_credential": true,
+    "android_sse_config": {
+      "read_timeout_seconds": 300
+    },
+    "android_willow_sextant": true,
+    "cai_serene_cookie": true,
+    "ccr_step_up_reauth": true,
+    "claudeai_bradawl_runs": true,
+    "claudeai_hazel_cairn": true,
+    "claudeai_home_widget_v2": true,
+    "claudeai_invitation_waits_for_sign_in": true,
+    "claudeai_melodic_taco": true,
+    "claudeai_play_age_signals_access_enabled": false,
+    "claudeai_sign_in_clear_of_hinge": true,
+    "claudeai_sign_in_layout": true,
+    "claudeai_sign_in_refusal_stays": false,
+    "claudeai_sign_in_sheet_all_accounts": false,
+    "claudeai_welcome_back_sign_in": false,
+    "cuj_event_logging_config": {
+      "allowed_actions": [
+        "*"
+      ],
+      "device_id_actions": [
+        "auth.login",
+        "auth.signup",
+        "auth.account_switch",
+        "app.bootstrap"
+      ],
+      "enabled": true
+    },
+    "cuj_user_fault_error_codes": [
+      "login_link_not_found",
+      "login_link_already_used",
+      "login_link_expired",
+      "expired_code",
+      "email_already_registered",
+      "account_banned",
+      "sso_required",
+      "sso_blocking_account_creation",
+      "sso_blocking_login",
+      "sso_login_enforced",
+      "org_creation_blocked",
+      "no_new_orgs_for_parent",
+      "oauth_client_blocks_new_accounts",
+      "domain_not_verified",
+      "mismatched_domain",
+      "tenant_restriction_violation",
+      "ip_not_in_allowed_range",
+      "organization_disabled",
+      "subscription_past_due",
+      "free_user_project_limit",
+      "project_limit_reached",
+      "kyc_pending",
+      "public_projects_disabled",
+      "exceeded_max_image_limit_per_chat",
+      "exceeded_max_uploads_per_message",
+      "compaction_skipped_insufficient_expected_savings",
+      "compaction_skipped_no_valid_horizon",
+      "compaction_skipped_exceeds_context_limit",
+      "compaction_skipped_too_few_messages",
+      "chat_conversation_not_found",
+      "setup_card_error",
+      "card_declined",
+      "payment_incomplete",
+      "invalid_address",
+      "setup_validation_error",
+      "plan_ineligible",
+      "no_billing_address",
+      "wiggle_container_in_use",
+      "no_speech_detected",
+      "conversation_already_exists",
+      "MISMATCH_ACCOUNT_ID",
+      "phone_number_temp_blocked",
+      "too_many_attempts",
+      "unsupported_phone_number_geo",
+      "managed_config_magic_link_disabled",
+      "language_not_supported",
+      "PENDING_PURCHASE",
+      "purchase_not_allowed",
+      "not_available_in_storefront",
+      "compaction_skipped_forbidden_taint",
+      "UNKNOWN_UPDATE_APP",
+      "CONNECTION_ERROR",
+      "BILLING_UNAVAILABLE",
+      "NETWORK_ERROR",
+      "account_not_visible",
+      "organization_not_visible",
+      "invalid_state",
+      "signups_disabled",
+      "signups_disabled_in_region",
+      "incorrect_verification_code",
+      "sso_url_parse_error",
+      "invalid_apple_token",
+      "unknown",
+      "DEVELOPER_ERROR_ACCOUNT_MISMATCH",
+      "apple_receipt_cross_account_token_rejected",
+      "apple_receipt_org_membership_mismatch",
+      "apple_receipt_other_account_subscription_active",
+      "apple_receipt_purchase_refused",
+      "credits_required",
+      "account_session_invalid",
+      "region_unavailable",
+      "DEVELOPER_ERROR_REPLACEMENT_INELIGIBLE",
+      "DEVELOPER_ERROR_COUNTRY_UNAVAILABLE",
+      "ClaudeRegionUnavailableException",
+      "ClaudeApiServices.ClaudeRegionUnavailableError.1",
+      "server_session_invalid",
+      "NoCredentialException",
+      "GetCredentialProviderConfigurationException",
+      "missing_organization",
+      "DEVELOPER_ERROR_APP_NOT_SIGNED",
+      "magic_link_no_pending_email",
+      "usage_limit_reached",
+      "usage_policy_refusal",
+      "billing",
+      "magic_link_email_mismatch",
+      "DEVELOPER_ERROR_DUPLICATE_PURCHASE",
+      "org.openid.appauth.general.-15",
+      "com.google.GIDSignIn.-6",
+      "storefront_unsupported",
+      "file_too_large",
+      "prompt_too_long",
+      "compaction_skipped_no_messages",
+      "subscription_expired",
+      "subscription_in_billing_retry",
+      "subscription_revoked",
+      "invalid_phone_number",
+      "unsupported_phone_line_type",
+      "sms_not_supported",
+      "wrapperHandshakeFailed.CONNECTOR_AUTH_REQUIRED",
+      "WebViewOutdated",
+      "WebViewUnavailable"
+    ],
+    "growthbook_exposure_sample_rate": {
+      "experiment_sample_rate": 1,
+      "feature_sample_rate": 1,
+      "unauthed_experiment_sample_rate": 1,
+      "unauthed_feature_sample_rate": 0
+    },
+    "home_widget_system_theme": false,
+    "mobile_datadog_rum_enabled": true,
+    "mobile_global_aa": {
+      "v": 1
+    },
+    "mobile_long_task_log_thresholds_ms": [
+      700,
+      2000,
+      5000
+    ],
+    "mobile_new_onboarding_config": {
+      "pages": [
+        "intro",
+        "age",
+        "phone",
+        "name",
+        "grove",
+        "subscription"
+      ],
+      "showPermissionsStep": false
+    },
+    "mobile_observability_config": {
+      "datadog_event_sampling_rate": 1,
+      "datadog_rum_profiler_sample_rate": 0.001,
+      "image_load_sample_rate": 0.02,
+      "process_exit_sample_rate": 0.1,
+      "trace_sample_rate": 0.005
+    },
+    "onboarding_age_verification": {
+      "minimumAge": 18,
+      "useBirthdatePicker": false
+    }
+  }
+}
