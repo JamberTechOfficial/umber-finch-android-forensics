@@ -1,0 +1,28 @@
+{
+  "title": "Android Root Forensic Audit: Umber Finch Counterpart in com.anthropic.claude (v1.261214.19)",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Root-level digital forensic and Dalvik bytecode audit of the Android counterpart to Anthropic's Umber Finch (assets/tables.bin and 70-class Lh32/* embedded bytecode VM) in com.anthropic.claude v1.261214.19, including 139 instruction-aligned APIs, GrowthBook flag audit, five dormancy proofs, and clean-room verification tooling.",
+  "creators": [
+    {
+      "name": "JamberTechOfficial"
+    }
+  ],
+  "keywords": [
+    "Android Forensics",
+    "DFIR",
+    "Reverse Engineering",
+    "Umber Finch",
+    "Anthropic Claude",
+    "Mobile Security",
+    "Bytecode VM"
+  ],
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/JamberTechOfficial/android-ai-triggered-vms-forensics",
+      "relation": "isSupplementedBy",
+      "resource_type": "publication-report"
+    }
+  ]
+}

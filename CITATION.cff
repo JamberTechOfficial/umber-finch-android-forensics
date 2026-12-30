@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this forensic audit, SHA-256 manifest, or Dalvik API inventory, please cite it using this metadata."
+title: "Android Root Forensic Audit: Umber Finch Counterpart in com.anthropic.claude (v1.261214.19)"
+type: software
+authors:
+  - alias: "JamberTechOfficial"
+    name: "JamberTechOfficial"
+repository-code: "https://github.com/JamberTechOfficial/umber-finch-android-forensics"
+url: "https://github.com/JamberTechOfficial/umber-finch-android-forensics"
+version: "1.2.0"
+date-released: "2026-12-30"
+keywords:
+  - android-forensics
+  - dfir
+  - reverse-engineering
+  - umber-finch
+  - anthropic
+  - claude
+  - mobile-security
+  - dalvik
+license: "CC-BY-4.0"

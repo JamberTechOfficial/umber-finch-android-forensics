@@ -63,6 +63,7 @@ flowchart TD
 | [`evidence/SHA256SUMS.txt`](./evidence/SHA256SUMS.txt) | Cryptographic verification manifest (`base.apk` + `assets/tables.bin`) for independent byte-for-byte hash matching |
 | [`evidence/tables_bin_hex_proof.txt`](./evidence/tables_bin_hex_proof.txt) | DMCA-safe 128-byte header & 64-byte footer hex excerpt, ZIP `STORED` metadata, and byte-frequency Chi-Square / entropy proof |
 | [`REPRODUCE.md`](./REPRODUCE.md) | Step-by-step commands to extract `assets/tables.bin` from your own Play Store APK and verify exact hash matches locally |
+| [`evidence/VERIFICATION_LINKS.md`](./evidence/VERIFICATION_LINKS.md) | VirusTotal SHA-256 lookups, APK archive references, and Zenodo DOI citation metadata ([`CITATION.cff`](./CITATION.cff)) |
 | [`scripts/audit_claude_apk.py`](./scripts/audit_claude_apk.py) | Standalone zero-dependency Python 3 auditor to check any `com.anthropic.claude` `base.apk` for `assets/tables.bin` and DEX indicators |
 
 ---
