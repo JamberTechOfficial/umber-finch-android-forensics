@@ -17,5 +17,7 @@ To preserve copyright compliance (zero raw proprietary binaries redistributed on
 - **APK Signing Scheme:** APK Signature Scheme v2/v3 (Play App Signing)
 - **Verification Steps:** See [`REPRODUCE.md`](../REPRODUCE.md) and [`evidence/SHA256SUMS.txt`](./SHA256SUMS.txt).
 
-## 3. Academic Archiving (Zenodo DOI Ready)
-This repository includes [`CITATION.cff`](../CITATION.cff) and [`.zenodo.json`](../.zenodo.json) so releases can be archived directly on [Zenodo](https://zenodo.org) with a permanent DOI (research reports, JSON datasets, and scripts only — zero proprietary binaries).
+## 3. Permanent Academic Archive (CERN / Zenodo DOI)
+- **Version DOI (`v1.2.0`):** [`10.5281/zenodo.25800982`](https://doi.org/10.5281/zenodo.25800982) ([Zenodo Record](https://zenodo.org/records/25800982))
+- **Concept DOI (All Versions):** [`10.5281/zenodo.25800981`](https://doi.org/10.5281/zenodo.25800981)
+- **Citation Metadata:** [`CITATION.cff`](../CITATION.cff) & [`.zenodo.json`](../.zenodo.json) (reports, JSON datasets, and verification scripts — zero proprietary binaries).

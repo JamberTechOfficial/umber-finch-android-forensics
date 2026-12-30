@@ -2,7 +2,8 @@
 
 ![Anthropic's Umber Finch on Android — DFIR & Dalvik Audit Overview](./assets/social-preview.png)
 
-[![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-22c55e?style=flat-square)](https://github.com/JamberTechOfficial/umber-finch-android-forensics/releases/tag/v1.0.0)
+[![Release v1.2.0](https://img.shields.io/badge/release-v1.2.0-22c55e?style=flat-square)](https://github.com/JamberTechOfficial/umber-finch-android-forensics/releases/tag/v1.2.0)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25800982.svg)](https://doi.org/10.5281/zenodo.25800982)
 [![Target APK](https://img.shields.io/badge/com.anthropic.claude-v1.261214.19%20(26121419)-ef4444?style=flat-square)](#quick-summary)
 [![Verified APIs](https://img.shields.io/badge/Dalvik%20Aligned%20APIs-139-f59e0b?style=flat-square)](./evidence/lh32_bytecode_inventory.json)
 [![Sanitized](https://img.shields.io/badge/PII%20%26%20Binaries-Zero%20Included-3b82f6?style=flat-square)](#privacy-legal--disclosure-notice)
