@@ -1,0 +1,4 @@
+# Cryptographic Verification Manifest — com.anthropic.claude v1.261214.19 (26121419)
+# Raw proprietary binaries are intentionally omitted (DMCA-safe). Verify against your own APK.
+d6a34c8b136a8eb372024f5dde3a9b2a1e54c319446e2b3a3ba3759ec2c726c6  com.anthropic.claude-v1.261214.19/base.apk  # 70694896 bytes
+002125268202d3d78b7336ad40b2a99dcca2b5818bdbe6eb54cb157f2203407f  com.anthropic.claude-v1.261214.19/assets/tables.bin  # 59190 bytes, STORED, entropy=7.996802

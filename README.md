@@ -60,6 +60,9 @@ flowchart TD
 | [`evidence/growthbook_flag_audit.json`](./evidence/growthbook_flag_audit.json) | SHA-256 Base64 hash audit of all 74 GrowthBook flags cached on device (43 decoded; proving `android_mossy_pebble` & `android_tawny_lichen` absent) |
 | [`evidence/dormancy_and_containment_log.json`](./evidence/dormancy_and_containment_log.json) | Five independent dormancy proofs, full-device sweep scope, false-positive exclusions, and post-containment verification |
 | [`evidence/iocs.json`](./evidence/iocs.json) | Structured Indicators of Compromise / Forensic Indicators (hashes, endpoints, headers, flags, Keystore alias, regexes) |
+| [`evidence/SHA256SUMS.txt`](./evidence/SHA256SUMS.txt) | Cryptographic verification manifest (`base.apk` + `assets/tables.bin`) for independent byte-for-byte hash matching |
+| [`evidence/tables_bin_hex_proof.txt`](./evidence/tables_bin_hex_proof.txt) | DMCA-safe 128-byte header & 64-byte footer hex excerpt, ZIP `STORED` metadata, and byte-frequency Chi-Square / entropy proof |
+| [`REPRODUCE.md`](./REPRODUCE.md) | Step-by-step commands to extract `assets/tables.bin` from your own Play Store APK and verify exact hash matches locally |
 | [`scripts/audit_claude_apk.py`](./scripts/audit_claude_apk.py) | Standalone zero-dependency Python 3 auditor to check any `com.anthropic.claude` `base.apk` for `assets/tables.bin` and DEX indicators |
 
 ---
