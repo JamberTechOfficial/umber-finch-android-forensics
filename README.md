@@ -6,7 +6,9 @@
 [![Target APK](https://img.shields.io/badge/com.anthropic.claude-v1.261214.19%20(26121419)-ef4444?style=flat-square)](#quick-summary)
 [![Verified APIs](https://img.shields.io/badge/Dalvik%20Aligned%20APIs-139-f59e0b?style=flat-square)](./evidence/lh32_bytecode_inventory.json)
 [![Sanitized](https://img.shields.io/badge/PII%20%26%20Binaries-Zero%20Included-3b82f6?style=flat-square)](#privacy-legal--disclosure-notice)
+[![Part 2 Multi-AI Audit](https://img.shields.io/badge/Part%202-Beyond%20Umber%20Finch%20(Multi--AI)-a855f7?style=flat-square)](https://github.com/JamberTechOfficial/android-ai-triggered-vms-forensics)
 
+> **Part 2 Follow-Up Audit Published:** [`JamberTechOfficial/android-ai-triggered-vms-forensics`](https://github.com/JamberTechOfficial/android-ai-triggered-vms-forensics) — Full device-wide audit across 20 Android AI apps, uncovering active **Google DroidGuard** (plus 18 third-party `app_pccache/pcam.jar` deployments), **ByteDance MetaSec** (`navi_vm` XOR-`0x08` decoded WASI/WASM tasks), and **OpenAI ChatGPT** (Sentinel + 8.36 MB Valdi OTA QuickJS + `libpersonaintegrity.so` native RASP).  
 > **Forensic Verdict:** **FOUND (Android Counterpart Present in Installed Play Store APK — Confirmed Dormant, Never Executed, and Contained)**  
 > **Target Device:** Samsung Galaxy S20 (`SM-G980F`, Android 13, Rooted via Magisk `uid=0`)  
 > **Audit Date:** December 29, 2026  
